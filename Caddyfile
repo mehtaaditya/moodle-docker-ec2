@@ -1,4 +1,6 @@
 {$SITE_DOMAIN} {
     encode zstd gzip
-    reverse_proxy moodle:80
+    reverse_proxy moodle:80 {
+        header_up Host {upstream_hostport}
+    }
 }
