@@ -72,7 +72,8 @@ services:
     restart: unless-stopped
     profiles:
       - cron
-    command: ["sh", "-c", "while true; do php admin/cli/cron.php || exit 1; sleep 60; done"]
+    user: www-data
+    command: ["sh", "-c", "while true; do php /var/www/html/admin/cli/cron.php || exit 1; sleep 60; done"]
     environment:
       DB_HOST: db
       DB_NAME: ${DB_NAME:?Set DB_NAME in .env}
