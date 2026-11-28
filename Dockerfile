@@ -50,5 +50,6 @@ RUN printf '%s\n' \
         > /usr/local/etc/php/conf.d/moodle.ini
 
 COPY config.php /var/www/html/config.php
+COPY theme/steadyframe /var/www/html/public/theme/steadyframe
 
 EXPOSE 80

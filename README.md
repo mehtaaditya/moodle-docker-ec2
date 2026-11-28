@@ -1,6 +1,6 @@
 # Moodle on Docker for EC2
 
-A minimal self-hosted Moodle deployment using Moodle 5.3.1, PHP 8.3, MariaDB 11.4, and Caddy for automatic HTTPS. Moodle's code is baked into the image; Moodle data and database files use persistent Docker volumes.
+A minimal self-hosted Moodle deployment using Moodle 5.3.1, PHP 8.3, MariaDB 11.4, and Caddy for automatic HTTPS. The image includes the Steadyframe Academy child theme, based on Moodle Boost. Moodle's code is baked into the image; Moodle data and database files use persistent Docker volumes.
 
 ## Requirements
 
@@ -29,12 +29,20 @@ docker compose ps
 docker compose logs -f caddy moodle
 ```
 
-Visit `https://<your-domain>` and complete Moodle's first-run setup. Caddy obtains and renews the TLS certificate automatically. The DNS record must resolve publicly, and ports 80 and 443 must be reachable for certificate issuance.
+Visit `https://<your-domain>` and complete Moodle's first-run setup. On the first admin page load, Moodle will detect and install the included Steadyframe Academy theme. Then select **Site administration > Appearance > Themes > Theme selector** and apply **Steadyframe Academy**. Caddy obtains and renews the TLS certificate automatically. The DNS record must resolve publicly, and ports 80 and 443 must be reachable for certificate issuance.
 
 After completing setup, start Moodle's scheduled task runner:
 
 ```sh
 docker compose --profile cron up -d
+```
+
+To install the included theme on an already configured instance, rebuild the Moodle image and run Moodle's upgrade step before selecting the theme:
+
+```sh
+docker compose up -d --build moodle
+docker compose exec --user www-data moodle php admin/cli/upgrade.php --non-interactive
+docker compose exec --user www-data moodle php admin/cli/purge_caches.php
 ```
 
 ## Operations
