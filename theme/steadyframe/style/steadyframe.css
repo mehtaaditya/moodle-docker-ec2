@@ -1,24 +1,28 @@
 :root {
-    --sf-ink: #17233b;
-    --sf-muted: #64748b;
-    --sf-primary: #4f46e5;
-    --sf-primary-dark: #4338ca;
-    --sf-accent: #14b8a6;
+    --sf-ink: #17213a;
+    --sf-muted: #68758d;
+    --sf-primary: #5b55d9;
+    --sf-primary-dark: #4942bd;
+    --sf-accent: #eab66b;
+    --sf-night: #111a32;
     --sf-surface: #ffffff;
-    --sf-page: #f5f7fb;
-    --sf-border: #e5eaf2;
-    --sf-radius: 1rem;
-    --sf-shadow: 0 12px 32px rgb(23 35 59 / 7%);
+    --sf-page: #f4f6fb;
+    --sf-border: #e7eaf2;
+    --sf-radius: 1.15rem;
+    --sf-shadow: 0 16px 40px rgb(23 33 58 / 8%);
 }
 
 html,
 body {
-    background: var(--sf-page);
+    background:
+        radial-gradient(ellipse at 82% 0, rgb(91 85 217 / 6%), transparent 32rem),
+        var(--sf-page);
     color: var(--sf-ink);
 }
 
 body {
     font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: -0.01em;
 }
 
 a {
@@ -31,21 +35,50 @@ a:focus {
 }
 
 .navbar.fixed-top {
-    min-height: 4.5rem;
-    background: rgb(255 255 255 / 94%);
-    border-bottom: 1px solid var(--sf-border);
-    box-shadow: 0 4px 18px rgb(23 35 59 / 4%);
+    min-height: 4.75rem;
+    background-color: var(--sf-night) !important;
+    border-bottom: 1px solid rgb(255 255 255 / 8%);
+    box-shadow: 0 8px 26px rgb(13 21 41 / 18%);
     backdrop-filter: blur(14px);
 }
 
-.navbar .navbar-brand,
-.navbar .nav-link {
-    color: var(--sf-ink);
+.navbar.fixed-top .navbar-brand,
+.navbar.fixed-top .nav-link,
+.navbar.fixed-top .icon,
+.navbar.fixed-top .usermenu .dropdown-toggle,
+.navbar.fixed-top .popover-region-toggle {
+    color: #d7dced !important;
 }
 
-.navbar .nav-link.active,
-.navbar .nav-link:hover {
-    color: var(--sf-primary);
+.navbar.fixed-top .primary-navigation .mds-nav-pill {
+    color: #d7dced !important;
+}
+
+.navbar.fixed-top .primary-navigation .mds-nav-pill--selected {
+    color: var(--sf-ink) !important;
+    background: #fff !important;
+}
+
+.navbar.fixed-top .editmode-switch-form,
+.navbar.fixed-top .editmode-switch-form label {
+    color: #d7dced !important;
+}
+
+.navbar.fixed-top .editmode-switch-form .mds-switch-label {
+    color: #d7dced !important;
+}
+
+.navbar.fixed-top .navbar-brand {
+    color: #fff !important;
+    font-weight: 750;
+    letter-spacing: -0.04em;
+}
+
+.navbar.fixed-top .nav-link.active,
+.navbar.fixed-top .nav-link:hover {
+    color: #fff !important;
+    background: rgb(255 255 255 / 9%);
+    border-radius: 0.7rem;
 }
 
 #page.drawers {
@@ -53,14 +86,72 @@ a:focus {
 }
 
 #page-header {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.75rem;
 }
 
 #page-header h1,
 .page-header-headings h1 {
     color: var(--sf-ink);
-    font-weight: 750;
-    letter-spacing: -0.035em;
+    font-weight: 760;
+    letter-spacing: -0.045em;
+}
+
+#page-my-index #page-header {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-height: 15rem;
+    align-items: center;
+    overflow: hidden;
+    padding: clamp(2rem, 5vw, 3.75rem);
+    border: 0;
+    border-radius: 1.6rem;
+    background:
+        radial-gradient(circle at 82% 42%, rgb(167 160 255 / 34%), transparent 13rem),
+        radial-gradient(circle at 94% 0, rgb(234 182 107 / 30%), transparent 15rem),
+        linear-gradient(112deg, #121b35 0%, #282d59 52%, #534bc5 100%);
+    box-shadow: 0 24px 54px rgb(34 38 91 / 22%);
+}
+
+#page-my-index #page-header::after {
+    position: absolute;
+    z-index: -1;
+    top: -5rem;
+    right: 7%;
+    width: 20rem;
+    height: 20rem;
+    border: 1px solid rgb(255 255 255 / 18%);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 2rem rgb(255 255 255 / 4%),
+        0 0 0 4rem rgb(255 255 255 / 3%);
+    content: "";
+}
+
+#page-my-index #page-header h1 {
+    max-width: 13ch;
+    color: #fff;
+    font-size: clamp(2.4rem, 5vw, 3.7rem);
+    line-height: 1.05;
+}
+
+#page-my-index #page-header h1::after {
+    display: block;
+    margin-top: 0.9rem;
+    color: rgb(255 255 255 / 78%);
+    content: "A smarter space to learn, grow, and move forward.";
+    font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+    font-weight: 450;
+    letter-spacing: 0;
+    line-height: 1.5;
+}
+
+#page-my-index #page-header .btn,
+#page-my-index #page-header button {
+    color: #fff;
+    border-color: rgb(255 255 255 / 24%);
+    background: rgb(255 255 255 / 12%);
+    backdrop-filter: blur(8px);
 }
 
 .block,
@@ -70,11 +161,18 @@ a:focus {
     border: 1px solid var(--sf-border);
     border-radius: var(--sf-radius);
     box-shadow: var(--sf-shadow);
+    transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
 .block,
 .card {
     background: var(--sf-surface);
+}
+
+.block:hover,
+.activity-item:hover,
+.course-card:hover {
+    box-shadow: 0 20px 46px rgb(23 33 58 / 11%);
 }
 
 .block .card,
@@ -92,10 +190,65 @@ a:focus {
 
 #page-my-index .block {
     overflow: hidden;
+    padding: 0.35rem;
+    border-color: rgb(223 228 239 / 85%);
+    background: rgb(255 255 255 / 94%);
+}
+
+#page-my-index .block .card-title,
+#page-my-index .block h3 {
+    font-size: 1.25rem;
+    letter-spacing: -0.025em;
+}
+
+#page-my-index .block_myoverview .dashboard-card {
+    overflow: hidden;
+    border: 1px solid var(--sf-border);
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgb(23 33 58 / 7%);
+}
+
+#page-my-index .block_myoverview .dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 34px rgb(23 33 58 / 13%);
+}
+
+#page-my-index .block_myoverview .dashboard-card .card-img,
+#page-my-index .block_myoverview .course-card .card-img-top {
+    position: relative;
+    overflow: hidden;
+    min-height: 9rem;
+    background-position: center;
+    background-size: cover;
+}
+
+#page-my-index .block_myoverview .course-card .card-img-top::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, rgb(17 26 50 / 12%), rgb(91 85 217 / 22%));
+    content: "";
+}
+
+#page-my-index .block_myoverview .dashboard-card .card-body {
+    padding: 1.15rem;
+}
+
+#page-my-index .block_myoverview .course-card .card-body {
+    padding: 1.2rem;
+}
+
+.course-content ul.topics li.section,
+.course-content ul.weeks li.section {
+    margin-bottom: 1rem;
+    padding: 1.25rem 1.4rem;
+    border: 1px solid var(--sf-border);
+    border-radius: var(--sf-radius);
+    background: #fff;
+    box-shadow: 0 8px 24px rgb(23 33 58 / 5%);
 }
 
 .btn {
-    border-radius: 0.7rem;
+    border-radius: 0.75rem;
     font-weight: 600;
     transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
 }
@@ -108,7 +261,7 @@ a:focus {
     color: #fff;
     background: var(--sf-primary);
     border-color: var(--sf-primary);
-    box-shadow: 0 6px 14px rgb(79 70 229 / 20%);
+    box-shadow: 0 7px 18px rgb(91 85 217 / 24%);
 }
 
 .btn-primary:hover,
@@ -130,7 +283,7 @@ a:focus {
 .custom-select:focus,
 .form-select:focus {
     border-color: var(--sf-primary);
-    box-shadow: 0 0 0 0.2rem rgb(79 70 229 / 14%);
+    box-shadow: 0 0 0 0.2rem rgb(91 85 217 / 16%);
 }
 
 .badge {
@@ -152,6 +305,16 @@ a:focus {
         min-height: 3.75rem;
     }
 
+    #page-my-index #page-header {
+        min-height: 12rem;
+        padding: 1.75rem;
+        border-radius: 1.1rem;
+    }
+
+    #page-my-index #page-header::after {
+        right: -9rem;
+    }
+
     #page-header h1,
     .page-header-headings h1 {
         font-size: 1.8rem;
@@ -162,6 +325,11 @@ a:focus {
     .activity-item,
     .course-card {
         border-radius: 0.8rem;
+    }
+
+    .course-content ul.topics li.section,
+    .course-content ul.weeks li.section {
+        padding: 1rem;
     }
 }
 
