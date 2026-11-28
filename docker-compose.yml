@@ -36,8 +36,11 @@ services:
       db:
         condition: service_healthy
     networks:
-      - frontend
-      - backend
+      frontend: {}
+      backend: {}
+      edge:
+        aliases:
+          - moodleai
     healthcheck:
       test: ["CMD-SHELL", "curl --fail --silent --output /dev/null --header 'Host: moodle:80' --header 'X-Forwarded-Proto: https' http://localhost/ || exit 1"]
       interval: 30s
