@@ -57,6 +57,10 @@ The database, Moodle uploads, and Caddy certificates survive container replaceme
 
 For an update, first take and verify a backup, then update the Moodle version in both build-argument entries in `docker-compose.yml`, rebuild the image, and follow Moodle's supported upgrade path. Do not remove the named volumes when replacing containers.
 
+## Course cover artwork
+
+Original cover images for AI Foundations, IT Security, and Finance are in `assets/course-covers/`. The matching covers have been uploaded to the local Moodle courses. Course records and uploaded images are stored in Moodle's persistent data, not baked into the Docker image; upload the matching PNG under each course's **Settings > Course image** on a fresh instance.
+
 ## Security notes
 
 - The database is not published to the host or internet; only Caddy publishes ports 80 and 443.
