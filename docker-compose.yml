@@ -48,7 +48,6 @@ services:
       retries: 5
       start_period: 60s
 
-
   cron:
     build:
       context: .
@@ -76,11 +75,11 @@ services:
 volumes:
   dbdata:
   moodledata:
-  caddy_data:
-  caddy_config:
 
 networks:
-  frontend:
+  frontend: {}
   backend:
     internal: true
+  edge:
+    external: true
     name: ec2_default
