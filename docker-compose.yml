@@ -45,24 +45,6 @@ services:
       retries: 5
       start_period: 60s
 
-  caddy:
-    image: caddy:2
-    restart: unless-stopped
-    environment:
-      SITE_DOMAIN: ${SITE_DOMAIN:?Set SITE_DOMAIN in .env}
-    ports:
-      - "80:80"
-      - "443:443"
-      - "443:443/udp"
-    volumes:
-      - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - caddy_data:/data
-      - caddy_config:/config
-    depends_on:
-      moodle:
-        condition: service_healthy
-    networks:
-      - frontend
 
   cron:
     build:
@@ -98,3 +80,4 @@ networks:
   frontend:
   backend:
     internal: true
+    name: ec2_default
