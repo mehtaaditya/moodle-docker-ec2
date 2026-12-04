@@ -3,3 +3,7 @@
 !.env.example
 data/
 backups/
+.venv/
+ai-foundations-export.json
+__pycache__/
+*.py[cod]

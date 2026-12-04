@@ -4,604 +4,168 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R] /Count 5 >>
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Length 2021 >>
-stream
-BT
-/F1 10 Tf
-48 750 Td
-14 TL
-/F1 18 Tf
-(AI FOUNDATIONS) Tj
-0 -24 Td
-/F1 10 Tf
-() Tj
-T*
-(Learner handout | Module 1 | Version 1.0) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AI FOUNDATIONS: FROM EXAMPLES TO USEFUL ANSWERS) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-01 LEARNING GOALS) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(After this lesson, learners can explain the difference between artificial intelligence,) Tj
-T*
-(machine learning, and generative AI; trace a simple AI workflow; describe why an AI answer) Tj
-T*
-(can be wrong; and explain how retrieval-augmented generation \(RAG\) grounds an answer in) Tj
-T*
-(provided documents.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-02 WHAT AI MEANS) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(Artificial intelligence \(AI\) is a broad name for computer systems designed to perform tasks) Tj
-T*
-(associated with human abilities, such as recognizing patterns, understanding language,) Tj
-T*
-(making predictions, or generating content. AI is not a single technique and does not imply) Tj
-T*
-(human-like understanding.) Tj
-T*
-() Tj
-T*
-(Machine learning \(ML\) is one way to build AI. A model learns statistical patterns from) Tj
-T*
-(examples rather than following only hand-written rules. During training, an algorithm) Tj
-T*
-(adjusts model parameters to reduce errors on training examples. The trained model can then) Tj
-T*
-(estimate an output for new input. Its output is a prediction based on learned patterns, not) Tj
-T*
-(a guarantee.) Tj
-T*
-() Tj
-T*
-(Generative AI refers to models that produce new content, such as text, images, audio, or) Tj
-T*
-(code. A language model generates text by estimating likely next tokens from its input and) Tj
-T*
-(previous tokens. Fluent wording can make an answer sound certain even when its facts are) Tj
-T*
-(unsupported.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-03 A BASIC AI WORKFLOW) Tj
-0 -18 Td
-/F1 10 Tf
-ET
-endstream
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+<< /Length 5304 >>
+stream
+BT /F2 18 Tf 1 0 0 1 48 744 Tm (AI FOUNDATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 720 Tm (Learner handout | Module 1 | Version 1.0) Tj ET
+BT /F2 14 Tf 1 0 0 1 48 689 Tm (AI Foundations: From examples to useful answers) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 663 Tm (AF101-01 Learning goals) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 646 Tm (After this lesson, learners can explain the difference between artificial intelligence, machine) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 634 Tm (learning, and generative AI; trace a simple AI workflow; describe why an AI answer can be wrong;) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 622 Tm (and explain how retrieval-augmented generation \(RAG\) grounds an answer in provided documents.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 601 Tm (AF101-02 What AI means) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 584 Tm (Artificial intelligence \(AI\) is a broad name for computer systems designed to perform tasks) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 572 Tm (associated with human abilities, such as recognizing patterns, understanding language, making) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 560 Tm (predictions, or generating content. AI is not a single technique and does not imply human-like) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 548 Tm (understanding.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 532 Tm (Machine learning \(ML\) is one way to build AI. A model learns statistical patterns from examples) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 520 Tm (rather than following only hand-written rules. During training, an algorithm adjusts model) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 508 Tm (parameters to reduce errors on training examples. The trained model can then estimate an output) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 496 Tm (for new input. Its output is a prediction based on learned patterns, not a guarantee.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 480 Tm (Generative AI refers to models that produce new content, such as text, images, audio, or code. A) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 468 Tm (language model generates text by estimating likely next tokens from its input and previous) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 456 Tm (tokens. Fluent wording can make an answer sound certain even when its facts are unsupported.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 435 Tm (AF101-03 A basic AI workflow) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 418 Tm (A practical workflow has five parts: \(1\) define the task and success measure; \(2\) collect and) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 406 Tm (prepare suitable data; \(3\) choose or train a model; \(4\) evaluate it on examples it did not train) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 394 Tm (on; and \(5\) deploy it with monitoring and a way for people to review failures. The task and data) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 382 Tm (shape what the model can do. Poor, incomplete, or unrepresentative data can lead to poor) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 370 Tm (results.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 354 Tm (For a generative AI assistant, the workflow also includes instructions and context. A prompt) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 342 Tm (tells the model what to do. Context supplies information it should use. The model produces a) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 330 Tm (response, which may still need checking.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 309 Tm (AF101-04 Limits, errors, and responsible use) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 292 Tm (A model can make an incorrect prediction, miss important context, reflect biases in its data, or) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 280 Tm (produce plausible but false text. These are reasons to evaluate outputs and keep a human) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 268 Tm (involved when the consequences are important. Do not send personal, confidential, or sensitive) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 256 Tm (information to a service unless its data handling has been approved for that information. Use) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 244 Tm (only data you have permission to use.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 228 Tm (A useful review asks: Is the answer supported by evidence? Does it answer the actual question?) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 216 Tm (What happens if it is wrong? Is a person required to approve the result? Record uncertainty) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 204 Tm (instead of presenting a guess as fact.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 183 Tm (AF101-05 What RAG does) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 166 Tm (Retrieval-augmented generation \(RAG\) combines document search with a generative model. First, an) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 154 Tm (application splits approved documents into passages and stores searchable representations of) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 142 Tm (those passages. When a user asks a question, the application retrieves passages that appear) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 130 Tm (relevant. It then sends the question and selected passages to a language model, which drafts an) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 118 Tm (answer using that context.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 102 Tm (RAG can make an answer more grounded in a supplied knowledge collection, but it does not) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 90 Tm (guarantee truth. Retrieval can miss the right passage, documents can be outdated or) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 78 Tm (contradictory, and the model can misread the retrieved text. A useful RAG answer should identify) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 66 Tm (its supporting source and say when the available material does not answer the question.) Tj ET
+endstream
 endobj
 7 0 obj
-<< /Length 2679 >>
-stream
-BT
-/F1 10 Tf
-48 750 Td
-14 TL
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(A practical workflow has five parts: \(1\) define the task and success measure; \(2\) collect) Tj
-T*
-(and prepare suitable data; \(3\) choose or train a model; \(4\) evaluate it on examples it did) Tj
-T*
-(not train on; and \(5\) deploy it with monitoring and a way for people to review failures. The) Tj
-T*
-(task and data shape what the model can do. Poor, incomplete, or unrepresentative data can) Tj
-T*
-(lead to poor results.) Tj
-T*
-() Tj
-T*
-(For a generative AI assistant, the workflow also includes instructions and context. A prompt) Tj
-T*
-(tells the model what to do. Context supplies information it should use. The model produces a) Tj
-T*
-(response, which may still need checking.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-04 LIMITS, ERRORS, AND RESPONSIBLE USE) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(A model can make an incorrect prediction, miss important context, reflect biases in its) Tj
-T*
-(data, or produce plausible but false text. These are reasons to evaluate outputs and keep a) Tj
-T*
-(human involved when the consequences are important. Do not send personal, confidential, or) Tj
-T*
-(sensitive information to a service unless its data handling has been approved for that) Tj
-T*
-(information. Use only data you have permission to use.) Tj
-T*
-() Tj
-T*
-(A useful review asks: Is the answer supported by evidence? Does it answer the actual) Tj
-T*
-(question? What happens if it is wrong? Is a person required to approve the result? Record) Tj
-T*
-(uncertainty instead of presenting a guess as fact.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-05 WHAT RAG DOES) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(Retrieval-augmented generation \(RAG\) combines document search with a generative model.) Tj
-T*
-(First, an application splits approved documents into passages and stores searchable) Tj
-T*
-(representations of those passages. When a user asks a question, the application retrieves) Tj
-T*
-(passages that appear relevant. It then sends the question and selected passages to a) Tj
-T*
-(language model, which drafts an answer using that context.) Tj
-T*
-() Tj
-T*
-(RAG can make an answer more grounded in a supplied knowledge collection, but it does not) Tj
-T*
-(guarantee truth. Retrieval can miss the right passage, documents can be outdated or) Tj
-T*
-(contradictory, and the model can misread the retrieved text. A useful RAG answer should) Tj
-T*
-(identify its supporting source and say when the available material does not answer the) Tj
-T*
-(question.) Tj
-T*
-() Tj
-T*
-(For RAG preparation, keep each passage focused on one idea. Preserve the heading,) Tj
-T*
-ET
-endstream
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+<< /Length 5354 >>
+stream
+BT /F1 9 Tf 1 0 0 1 48 744 Tm (For RAG preparation, keep each passage focused on one idea. Preserve the heading, course/module) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 732 Tm (name, content ID, version, and source. Avoid mixing unrelated topics into one chunk. Remove) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 720 Tm (private learner data and content that the course team is not allowed to distribute.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 699 Tm (AF101-06 Key terms) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 682 Tm (Artificial intelligence: A broad field of systems performing tasks such as prediction,) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 670 Tm (recognition, or content generation. Machine learning: A way to build systems that learn) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 658 Tm (statistical patterns from examples. Model: A computational representation that maps input to an) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 646 Tm (estimated output. Training data: Examples used to fit a model. Generative AI: AI that creates) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 634 Tm (content in response to input. Prompt: Instructions or input provided to a generative model. RAG:) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 622 Tm (A system that retrieves relevant document passages and supplies them as context for generation.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 610 Tm (Evaluation: Checking model performance against defined criteria and examples.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 589 Tm (AF101-07 Knowledge check) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 572 Tm (1. Is machine learning the same thing as all AI? 2. Why can a fluent AI answer still be wrong?) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 560 Tm (3. Name the two core steps RAG combines. 4. Why should a RAG passage retain its heading and) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 548 Tm (source metadata?) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 532 Tm (Suggested answers: 1. No; ML is one approach within AI. 2. Fluency is not evidence; the model) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 520 Tm (may generate unsupported text. 3. Retrieval of relevant material and generation using that) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 508 Tm (material as context. 4. Metadata helps people and retrieval systems interpret, filter,) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 496 Tm (attribute, and update the passage.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 475 Tm (AI Foundations: Activities and facilitator notes) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 453 Tm (AF101-ACT-01 Sort the system) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 436 Tm (Time: 10 minutes. Format: individual or pairs. Goal: distinguish rules, prediction, and) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 424 Tm (generation.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 408 Tm (For each scenario, label the main approach as hand-written rules, machine-learning prediction,) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 396 Tm (or generative AI. Explain what evidence you would need before trusting its output.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 380 Tm (A. A shop applies a fixed rule: if an order total is above a stated threshold, show free) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 368 Tm (delivery. B. A system estimates whether a transaction may be fraudulent from historical) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 356 Tm (examples. C. An assistant drafts a product description from approved product details.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 340 Tm (Facilitator notes: A is a hand-written rule; B is an ML prediction; C is generative AI. Systems) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 328 Tm (can combine approaches. Ask learners to notice that the fraud estimate is a signal for review,) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 316 Tm (not proof of fraud. For the generated description, check that each factual claim matches the) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 304 Tm (source details.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 283 Tm (AF101-ACT-02 Test an AI answer) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 266 Tm (Time: 15 minutes. Format: groups of three. Goal: practice checking evidence and communicating) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 254 Tm (uncertainty.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 238 Tm (Use this deliberately incomplete source note: "The Northstar workshop introduces spreadsheet) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 226 Tm (skills. It runs for two sessions. The note does not state the dates, venue, price, or whether a) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 214 Tm (certificate is awarded." Ask an AI assistant: "When and where is the workshop, how much does it) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 202 Tm (cost, and do I get a certificate?") Tj ET
+BT /F1 9 Tf 1 0 0 1 48 186 Tm (Review the response against the note. Mark every claim as supported, unsupported, or absent.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 174 Tm (Rewrite the response so it answers only what the note supports and clearly identifies missing) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 162 Tm (details.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 146 Tm (Facilitator notes: The source supports the topic and two-session duration only. Dates, venue,) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 134 Tm (price, and certificate status are not given. A safe rewrite says those details are not available) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 122 Tm (in the supplied note and directs the learner to an approved source. Discuss why a) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 110 Tm (confident-sounding answer is not enough.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 89 Tm (AF101-ACT-03 Make a RAG-ready passage) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 72 Tm (Time: 20 minutes. Format: pairs. Goal: turn approved course material into traceable retrieval) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 60 Tm (chunks.) Tj ET
+endstream
 endobj
 9 0 obj
-<< /Length 1972 >>
-stream
-BT
-/F1 10 Tf
-48 750 Td
-14 TL
-(course/module name, content ID, version, and source. Avoid mixing unrelated topics into one) Tj
-T*
-(chunk. Remove private learner data and content that the course team is not allowed to) Tj
-T*
-(distribute.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-06 KEY TERMS) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(Artificial intelligence: A broad field of systems performing tasks such as prediction,) Tj
-T*
-(recognition, or content generation.) Tj
-T*
-() Tj
-T*
-(Machine learning: A way to build systems that learn statistical patterns from examples.) Tj
-T*
-() Tj
-T*
-(Model: A computational representation that maps input to an estimated output.) Tj
-T*
-() Tj
-T*
-(Training data: Examples used to fit a model.) Tj
-T*
-() Tj
-T*
-(Generative AI: AI that creates content in response to input.) Tj
-T*
-() Tj
-T*
-(Prompt: Instructions or input provided to a generative model.) Tj
-T*
-() Tj
-T*
-(RAG: A system that retrieves relevant document passages and supplies them as context for) Tj
-T*
-(generation.) Tj
-T*
-() Tj
-T*
-(Evaluation: Checking model performance against defined criteria and examples.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-07 KNOWLEDGE CHECK) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(1. Is machine learning the same thing as all AI? 2. Why can a fluent AI answer still be) Tj
-T*
-(wrong? 3. Name the two core steps RAG combines. 4. Why should a RAG passage retain its) Tj
-T*
-(heading and source metadata?) Tj
-T*
-() Tj
-T*
-(Suggested answers: 1. No; ML is one approach within AI. 2. Fluency is not evidence; the) Tj
-T*
-(model may generate unsupported text. 3. Retrieval of relevant material and generation using) Tj
-T*
-(that material as context. 4. Metadata helps people and retrieval systems interpret, filter,) Tj
-T*
-(attribute, and update the passage.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AI FOUNDATIONS: ACTIVITIES AND FACILITATOR NOTES) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-ET
-endstream
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
-endobj
-11 0 obj
-<< /Length 2342 >>
+<< /Length 2141 >>
 stream
-BT
-/F1 10 Tf
-48 750 Td
-14 TL
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-ACT-01 SORT THE SYSTEM) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(Time: 10 minutes. Format: individual or pairs. Goal: distinguish rules, prediction, and) Tj
-T*
-(generation.) Tj
-T*
-() Tj
-T*
-(For each scenario, label the main approach as hand-written rules, machine-learning) Tj
-T*
-(prediction, or generative AI. Explain what evidence you would need before trusting its) Tj
-T*
-(output.) Tj
-T*
-() Tj
-T*
-(A. A shop applies a fixed rule: if an order total is above a stated threshold, show free) Tj
-T*
-(delivery. B. A system estimates whether a transaction may be fraudulent from historical) Tj
-T*
-(examples. C. An assistant drafts a product description from approved product details.) Tj
-T*
-() Tj
-T*
-(Facilitator notes: A is a hand-written rule; B is an ML prediction; C is generative AI.) Tj
-T*
-(Systems can combine approaches. Ask learners to notice that the fraud estimate is a signal) Tj
-T*
-(for review, not proof of fraud. For the generated description, check that each factual claim) Tj
-T*
-(matches the source details.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-ACT-02 TEST AN AI ANSWER) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(Time: 15 minutes. Format: groups of three. Goal: practice checking evidence and) Tj
-T*
-(communicating uncertainty.) Tj
-T*
-() Tj
-T*
-(Use this deliberately incomplete source note: "The Northstar workshop introduces spreadsheet) Tj
-T*
-(skills. It runs for two sessions. The note does not state the dates, venue, price, or) Tj
-T*
-(whether a certificate is awarded." Ask an AI assistant: "When and where is the workshop, how) Tj
-T*
-(much does it cost, and do I get a certificate?") Tj
-T*
-() Tj
-T*
-(Review the response against the note. Mark every claim as supported, unsupported, or absent.) Tj
-T*
-(Rewrite the response so it answers only what the note supports and clearly identifies) Tj
-T*
-(missing details.) Tj
-T*
-() Tj
-T*
-(Facilitator notes: The source supports the topic and two-session duration only. Dates,) Tj
-T*
-(venue, price, and certificate status are not given. A safe rewrite says those details are) Tj
-T*
-(not available in the supplied note and directs the learner to an approved source. Discuss) Tj
-T*
-(why a confident-sounding answer is not enough.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-ET
-endstream
-endobj
-12 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
-endobj
-13 0 obj
-<< /Length 2038 >>
-stream
-BT
-/F1 10 Tf
-48 750 Td
-14 TL
-0 -5 Td
-/F1 12 Tf
-(AF101-ACT-03 MAKE A RAG-READY PASSAGE) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(Time: 20 minutes. Format: pairs. Goal: turn approved course material into traceable) Tj
-T*
-(retrieval chunks.) Tj
-T*
-() Tj
-T*
-(Use one paragraph from the lesson or a course document you are permitted to use. Create a) Tj
-T*
-(passage with one main idea. Add metadata fields for content ID, course, module, section) Tj
-T*
-(heading, version, and source. Write one factual question that the passage answers and one) Tj
-T*
-(question it does not answer. Exchange passages and see whether another pair can answer the) Tj
-T*
-(first question from the passage alone without guessing.) Tj
-T*
-() Tj
-T*
-(Facilitator notes: A useful chunk is focused, self-contained, and traceable. Keep qualifiers) Tj
-T*
-(and definitions that change meaning. Do not add answers that are absent from the source. If) Tj
-T*
-(the passage is ambiguous, revise it or retrieve a neighboring passage rather than inventing) Tj
-T*
-(a fact. Remove personal or restricted information before indexing.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-ACT-04 REFLECTION AND EXIT TICKET) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(In two or three sentences, explain one task where AI could help you, one way its output) Tj
-T*
-(could fail, and one check you would perform before acting on the output.) Tj
-T*
-() Tj
-T*
-(Facilitator notes: Look for a concrete task, a plausible failure mode, and a check tied to) Tj
-T*
-(evidence or impact. There is no requirement to use AI when a clear rule or human process is) Tj
-T*
-(more suitable.) Tj
-T*
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-0 -5 Td
-/F1 12 Tf
-(AF101-ACT-05 ANSWER GUIDE) Tj
-0 -18 Td
-/F1 10 Tf
-() Tj
-T*
-() Tj
-T*
-() Tj
-T*
-(The answer guide is intentionally embedded with each activity so learners and facilitators) Tj
-T*
-(can retrieve it with its question. Keep the facilitator notes attached to the corresponding) Tj
-T*
-(activity when exporting or indexing this document.) Tj
-T*
-() Tj
-T*
-ET
+BT /F1 9 Tf 1 0 0 1 48 744 Tm (Use one paragraph from the lesson or a course document you are permitted to use. Create a) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 732 Tm (passage with one main idea. Add metadata fields for content ID, course, module, section heading,) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 720 Tm (version, and source. Write one factual question that the passage answers and one question it) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 708 Tm (does not answer. Exchange passages and see whether another pair can answer the first question) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 696 Tm (from the passage alone without guessing.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 680 Tm (Facilitator notes: A useful chunk is focused, self-contained, and traceable. Keep qualifiers and) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 668 Tm (definitions that change meaning. Do not add answers that are absent from the source. If the) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 656 Tm (passage is ambiguous, revise it or retrieve a neighboring passage rather than inventing a fact.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 644 Tm (Remove personal or restricted information before indexing.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 623 Tm (AF101-ACT-04 Reflection and exit ticket) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 606 Tm (In two or three sentences, explain one task where AI could help you, one way its output could) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 594 Tm (fail, and one check you would perform before acting on the output.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 578 Tm (Facilitator notes: Look for a concrete task, a plausible failure mode, and a check tied to) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 566 Tm (evidence or impact. There is no requirement to use AI when a clear rule or human process is more) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 554 Tm (suitable.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 533 Tm (AF101-ACT-05 Answer guide) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 516 Tm (The answer guide is intentionally embedded with each activity so learners and facilitators can) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 504 Tm (retrieve it with its question. Keep the facilitator notes attached to the corresponding activity) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 492 Tm (when exporting or indexing this document.) Tj ET
 endstream
 endobj
 xref
-0 14
+0 11
 0000000000 65535 f 
 0000000015 00000 n 
 0000000064 00000 n 
-0000000147 00000 n 
-0000000217 00000 n 
-0000000343 00000 n 
-0000002416 00000 n 
-0000002542 00000 n 
-0000005273 00000 n 
-0000005399 00000 n 
-0000007423 00000 n 
-0000007551 00000 n 
-0000009946 00000 n 
-0000010074 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000468 00000 n 
+0000005824 00000 n 
+0000005960 00000 n 
+0000011366 00000 n 
+0000011503 00000 n 
 trailer
-<< /Size 14 /Root 1 0 R >>
+<< /Size 11 /Root 1 0 R >>
 startxref
-12165
+13697
 %%EOF

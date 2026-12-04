@@ -51,5 +51,9 @@ RUN printf '%s\n' \
 
 COPY config.php /var/www/html/config.php
 COPY theme/steadyframe /var/www/html/public/theme/steadyframe
+COPY local/courserag /var/www/html/public/local/courserag
+COPY tools/moodle.exporter.php /opt/moodle-exporter/moodle.exporter.php
+RUN chmod -R a-w /var/www/html/public/local/courserag \
+    && chmod 0444 /opt/moodle-exporter/moodle.exporter.php
 
 EXPOSE 80

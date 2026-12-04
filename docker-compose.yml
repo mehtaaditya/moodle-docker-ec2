@@ -30,6 +30,8 @@ services:
       DB_USER: ${DB_USER:?Set DB_USER in .env}
       DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
       MOODLE_WWWROOT: https://${SITE_DOMAIN:?Set SITE_DOMAIN in .env}
+      RAG_API_URL: http://rag-api:8000
+      RAG_API_TOKEN: ${RAG_API_TOKEN:?Set RAG_API_TOKEN in .env}
     volumes:
       - moodledata:/var/www/moodledata
     depends_on:
@@ -38,15 +40,94 @@ services:
     networks:
       frontend: {}
       backend: {}
-      edge:
-        aliases:
-          - moodleai
     healthcheck:
       test: ["CMD-SHELL", "curl --fail --silent --output /dev/null --header 'Host: moodle:80' --header 'X-Forwarded-Proto: https' http://localhost/ || exit 1"]
       interval: 30s
       timeout: 10s
       retries: 5
       start_period: 60s
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.2
+    restart: unless-stopped
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+    volumes:
+      - qdrantdata:/qdrant/storage
+    networks:
+      - backend
+
+  ollama:
+    image: ollama/ollama:0.40.20
+    restart: unless-stopped
+    profiles:
+      - local-model
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+      OLLAMA_KEEP_ALIVE: 2m
+      OLLAMA_NUM_PARALLEL: 1
+    volumes:
+      - ollamadata:/root/.ollama
+    ports:
+      - "127.0.0.1:11434:11434"
+    networks:
+      backend: {}
+      model-egress: {}
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+
+  rag-api:
+    build:
+      context: ./rag_service
+    restart: unless-stopped
+    environment:
+      RAG_API_TOKEN: ${RAG_API_TOKEN:?Set RAG_API_TOKEN in .env}
+      OLLAMA_URL: ${OLLAMA_URL:-http://ollama:11434}
+      OLLAMA_AUTH_HEADERS_JSON: ${OLLAMA_AUTH_HEADERS_JSON:-}
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:-qwen3:1.7b}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-nomic-embed-text}
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: moodle_course_chunks
+      WHISPER_MODEL: ${WHISPER_MODEL:-base}
+      WHISPER_CPU_THREADS: ${WHISPER_CPU_THREADS:-2}
+      MAX_MEDIA_DURATION_SECONDS: ${MAX_MEDIA_DURATION_SECONDS:-7200}
+      HF_HOME: /var/cache/huggingface
+    volumes:
+      - whispermodeldata:/var/cache/huggingface
+    depends_on:
+      qdrant:
+        condition: service_started
+    networks:
+      backend: {}
+      model-egress: {}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?Set SITE_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddydata:/data
+      - caddyconfig:/config
+    depends_on:
+      moodle:
+        condition: service_healthy
+    networks:
+      - frontend
 
   cron:
     build:
@@ -75,11 +156,14 @@ services:
 volumes:
   dbdata:
   moodledata:
+  caddydata:
+  caddyconfig:
+  qdrantdata:
+  ollamadata:
+  whispermodeldata:
 
 networks:
   frontend: {}
   backend:
     internal: true
-  edge:
-    external: true
-    name: ec2_default
+  model-egress: {}

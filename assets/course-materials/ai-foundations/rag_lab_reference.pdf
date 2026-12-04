@@ -1,0 +1,58 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2303 >>
+stream
+BT /F2 18 Tf 1 0 0 1 48 744 Tm (AI Foundations: RAG Lab Reference) Tj ET
+BT /F1 10 Tf 1 0 0 1 48 720 Tm (AI Foundations | RAG retrieval test) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 691 Tm (AI in brief) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 674 Tm (Artificial intelligence \(AI\) describes computer systems that perform tasks such as recognizing) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 662 Tm (patterns, making predictions, or generating content. Machine learning \(ML\) is one approach to) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 650 Tm (AI: models learn statistical patterns from examples. Generative AI creates text or other) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 638 Tm (content, but fluent output is not proof that its claims are correct.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 617 Tm (How retrieval-augmented generation works) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 600 Tm (RAG retrieves passages from approved documents and supplies them to a generative model as) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 588 Tm (context. A reliable answer should use the retrieved evidence, cite the source, and say when the) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 576 Tm (source does not contain the answer. Retrieval can miss a passage, and a model can still misread) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 564 Tm (it.) Tj ET
+BT /F2 11 Tf 1 0 0 1 48 543 Tm (Synthetic retrieval test) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 526 Tm (This is a fictional course-lab fixture created only to test document retrieval. It is not a real) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 514 Tm (service schedule or operational policy.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 498 Tm (Fact AF101-RAG-PROBE-01: The AI Foundations course lab backup is scheduled for Friday at 18:00) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 486 Tm (UTC.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 470 Tm (Fact AF101-RAG-PROBE-02: The verification marker for this lab reference is CEDAR-ORBIT-47.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 454 Tm (Answerable test: When is the AI Foundations course lab backup scheduled? Expected answer: Friday) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 442 Tm (at 18:00 UTC. Cite this reference and identify fact AF101-RAG-PROBE-01.) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 426 Tm (Unanswerable test: When is the production Moodle database backup scheduled? This reference does) Tj ET
+BT /F1 9 Tf 1 0 0 1 48 414 Tm (not say. Do not infer the production schedule from the fictional course-lab fixture.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2811
+%%EOF
