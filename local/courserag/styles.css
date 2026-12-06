@@ -103,6 +103,14 @@
     padding: 0.15rem 0 0.15rem 0.75rem;
 }
 
+.courserag-history-warning {
+    background: #fff7e6;
+    border-left: 0.2rem solid #d99a25;
+    color: #6b4d00;
+    margin: 0 0 1rem;
+    padding: 0.5rem 0.75rem;
+}
+
 #courserag-question {
     border: 1px solid #d5deea;
     border-radius: 0.8rem;

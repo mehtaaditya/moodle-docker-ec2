@@ -4,7 +4,7 @@ A Dockerized Moodle learning platform and an early-stage, course-scoped RAG (ret
 
 ## Product overview and current state
 
-The Moodle site contains AI Foundations, IT Security, and Finance courses. AI Foundations is the first course with a source-grounded chatbot. On a course homepage with current registered RAG sources, an enrolled learner with the required capability sees a separate **Ask AI about this course** launcher in the lower-right corner. Opening it reveals the chat panel without leaving the course page.
+The Moodle site contains AI Foundations, IT Security, and Finance courses. AI Foundations is the first course with a source-grounded chatbot. On an enabled course homepage or activity view with current registered RAG sources, an enrolled learner with the required capability sees a separate **Ask AI about this course** launcher in the lower-right corner. The same browser tab restores a separate conversation for each Moodle user and course as they move between that course's homepage and activities.
 
 The chat path is:
 
@@ -56,7 +56,7 @@ Each chunk has:
 - `source_hash`: a SHA-256 hash of the original PDF bytes or Moodle Page content. Chunks from the same source share this hash.
 - `text`: extracted passage text.
 
-The Moodle plugin stores activity identifiers and source hashes, not chat history. Qdrant stores each chunk's text, vector, source hash, and citation metadata. On every question, Moodle compares stored hashes with the current activities and sends the allowed source IDs/hashes to the private API; Qdrant filters on those exact values. A changed or replaced source is withheld until reindexed.
+The Moodle plugin stores activity identifiers and source hashes, not chat history on the server. The current browser tab retains chat messages in `sessionStorage`, separated by Moodle user and course; other courses have separate histories, and tabs do not share them. Qdrant stores each chunk's text, vector, source hash, and citation metadata. On every question, Moodle compares stored hashes with the current activities and sends the allowed source IDs/hashes to the private API; Qdrant filters on those exact values. A changed or replaced source is withheld until reindexed.
 
 ## Automated course-material indexing
 
@@ -105,7 +105,7 @@ Open `https://localhost` and sign in to Moodle. The local Moodle IDs currently u
 | AI Foundations - RAG Lab Reference PDF | `cmid = 10` | File resource |
 | AI Foundations - Module 1 Video subtitles | `cmid = 9` | Page |
 
-These are database-specific IDs; re-check them on a fresh install or restored site. The chatbot launcher appears on the AI Foundations course homepage for logged-in, actively enrolled users with the plugin capability and access to at least one current indexed activity. A local test learner named `ai-course-student` has been created in the current Moodle database and enrolled in AI Foundations. That account is not created by the Docker build or by this repository, and its password is intentionally not stored in Git.
+These are database-specific IDs; re-check them on a fresh install or restored site. The chatbot launcher appears on the AI Foundations course homepage and activity view pages for logged-in, actively enrolled users with the plugin capability and access to at least one current indexed activity. A local test learner named `ai-course-student` has been created in the current Moodle database and enrolled in AI Foundations. That account is not created by the Docker build or by this repository, and its password is intentionally not stored in Git.
 
 Follow [automated indexing setup and operations](tools/README.md) to install/upgrade the plugin, select courses, and enable scheduled runs. The manual source workflow remains documented there as a fallback.
 

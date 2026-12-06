@@ -4,9 +4,9 @@ This document covers the AI Foundations chatbot, model/vector services, source i
 
 ## What is running
 
-On the course homepage, **Ask AI about this course** appears as a separate launcher in the lower-right corner when the learner is logged in, actively enrolled, has `local/courserag:ask`, and has at least one current, visible registered source. Opening it reveals an expandable chat panel on the same page. AI Foundations is the initial pilot.
+On an enabled course homepage or an activity view page, **Ask AI about this course** appears as a separate launcher in the lower-right corner when the learner is logged in, actively enrolled, has `local/courserag:ask`, and has at least one current, visible registered source. The chat uses the current page's course context. Its transcript and open/closed state are restored per Moodle user and course when navigating between that course's homepage and activities in the same browser tab. AI Foundations is the initial pilot.
 
-In the chat composer, Enter sends the question and Shift+Enter inserts a new line. Replies and source links stay in the panel for the current page view.
+In the chat composer, Enter sends the question and Shift+Enter inserts a new line. The browser keeps the transcript in tab-scoped `sessionStorage`; Moodle and the RAG service do not store chat history, and separate browser tabs do not share it. Closing the tab ends that tab's chat history.
 
 The local stack uses:
 
@@ -15,7 +15,7 @@ The local stack uses:
 - **`rag_service/`**, a private FastAPI service, to call the configured Ollama-compatible endpoint for embeddings and answers, perform filtered vector search, and generate answers.
 - **`local/courserag`**, a Moodle plugin, to authenticate the learner, check course/activity permissions and live source hashes, call the RAG API, and return source links.
 
-Qdrant and the RAG API are attached only to Compose's internal backend network; their ports are not published to the host. In local development, Ollama is opt-in and its port is bound to loopback only. In the cloud, Ollama is not started; configure `OLLAMA_URL` to an authenticated HTTPS tunnel endpoint. Qdrant's anonymous usage telemetry is disabled. Moodle and the RAG API share a random bearer token from `.env`. The app does not save chat history or question text.
+Qdrant and the RAG API are attached only to Compose's internal backend network; their ports are not published to the host. In local development, Ollama is opt-in and its port is bound to loopback only. In the cloud, Ollama is not started; configure `OLLAMA_URL` to an authenticated HTTPS tunnel endpoint. Qdrant's anonymous usage telemetry is disabled. Moodle and the RAG API share a random bearer token from `.env`. Chat messages are retained only in the current browser tab's session storage, separated by user and course; they are not saved server-side.
 
 Qwen3 1.7B is a small starting model, not a high-capacity production model. On CPU, first responses and model switching may be slow. The configured model host needs enough memory for Ollama; the EC2 app host does not run Ollama when using the cloud profile.
 
@@ -199,7 +199,7 @@ If embedding or Qdrant indexing fails, the importer reports an error and does no
 
 ## Use and verify the chatbot
 
-Sign in as an enrolled AI Foundations student and open the course homepage. Use the **Ask AI about this course** launcher in the lower-right corner to open the chat panel and ask a question without leaving the course. The current local test user is `ai-course-student`; it is not provisioned on fresh deployments, and its password is not stored in the repository.
+Sign in as an enrolled AI Foundations student and open the course homepage. Use the **Ask AI about this course** launcher in the lower-right corner to open the chat panel and ask a question. Navigate to an activity view in the same course and confirm the conversation is restored; then open another course and confirm its separate context/history is shown. The widget should not appear on unrelated pages. The current local test user is `ai-course-student`; it is not provisioned on fresh deployments, and its password is not stored in the repository.
 
 Useful questions for the current RAG test material:
 

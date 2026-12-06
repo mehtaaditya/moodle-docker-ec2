@@ -12,7 +12,10 @@ class hook_listener {
         global $USER;
 
         $page = $hook->renderer->get_page();
-        if ($page->url->get_path() !== '/course/view.php'
+        $path = $page->url->get_path();
+        $iscoursepage = $path === '/course/view.php';
+        $isactivitypage = preg_match('~^/mod/[^/]+/view\.php$~', $path) === 1;
+        if ((!$iscoursepage && !$isactivitypage)
                 || !isset($page->course->id)
                 || !isloggedin()
                 || isguestuser()) {
@@ -20,17 +23,18 @@ class hook_listener {
         }
 
         $course = $page->course;
-        $sources = source_access::get_allowed_sources($course, (int)$USER->id);
+        $userid = (int)$USER->id;
+        $sources = source_access::get_allowed_sources($course, $userid);
         if (!$sources) {
             return;
         }
 
         $pluginversion = get_config('local_courserag', 'version');
         $page->requires->js(new \moodle_url('/local/courserag/chat.js', ['v' => $pluginversion]));
-        $hook->add_html(self::render_chat_widget($course, $sources));
+        $hook->add_html(self::render_chat_widget($course, $sources, $userid));
     }
 
-    private static function render_chat_widget(\stdClass $course, array $sources): string {
+    private static function render_chat_widget(\stdClass $course, array $sources, int $userid): string {
         $sourceitems = [];
         foreach ($sources as $source) {
             $sourceitems[] = \html_writer::tag(
@@ -50,11 +54,14 @@ class hook_listener {
             'id' => 'courserag-chat',
             'class' => 'courserag-chat',
             'aria-label' => get_string('chatheading', 'local_courserag'),
+            'data-course-id' => (int)$course->id,
+            'data-user-id' => $userid,
             'data-user-label' => get_string('you', 'local_courserag'),
             'data-assistant-label' => get_string('assistant', 'local_courserag'),
             'data-sources-label' => get_string('sourceslabel', 'local_courserag'),
             'data-sending' => get_string('sending', 'local_courserag'),
             'data-error' => get_string('chaterror', 'local_courserag'),
+            'data-history-warning' => get_string('historywarning', 'local_courserag'),
             'data-stylesheet-url' => (new \moodle_url(
                 '/local/courserag/styles.css',
                 ['v' => get_config('local_courserag', 'version')]
