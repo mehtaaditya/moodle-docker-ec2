@@ -120,6 +120,53 @@ class CourseRagApiTests(unittest.TestCase):
         )
         self.assertIn("Friday at 18:00 UTC", response.json()["answer"])
 
+    def test_course_answers_only_return_verified_citations(self):
+        client = FakeHttpClient()
+        request = client.request
+
+        def two_passages(method, url, json=None):
+            response = request(method, url, json=json)
+            points = response.payload["result"]["points"]
+            points.append({**points[0], "payload": {**points[0]["payload"], "page": 2}})
+            return response
+
+        with (
+            patch.object(main, "classify_message", return_value=("course", "")),
+            patch.object(main, "embed_texts", return_value=[[0.1, 0.2]]),
+            patch.object(main.httpx, "Client", return_value=client),
+            patch.object(client, "request", side_effect=two_passages),
+            patch.object(main, "ollama_request_json") as generate,
+        ):
+            for answer, valid in [
+                ("See [S2] and again [S2].", True),
+                ("Unsupported [S1] and [S3].", False),
+                ("No reference.", False),
+                ("Wrong format [s1] and [S2].", False),
+            ]:
+                with self.subTest(answer=answer):
+                    generate.return_value = {"message": {"content": answer}}
+                    response = self.client.post(
+                        "/chat",
+                        headers={"Authorization": "Bearer test-token"},
+                        json={
+                            "course_id": 2,
+                            "question": "What is the backup schedule?",
+                            "allowed_sources": [
+                                {"cmid": 10, "source_hash": "b" * 64, "role": "pdf"}
+                            ],
+                        },
+                    )
+                    self.assertEqual(response.status_code, 200)
+                    result = response.json()
+                    if valid:
+                        self.assertEqual(result["answer"], answer)
+                        self.assertEqual([s["reference"] for s in result["sources"]], ["S2"])
+                    else:
+                        self.assertNotEqual(result["answer"], answer)
+                        self.assertEqual(result["sources"], [])
+                    prompt = generate.call_args.kwargs["payload"]["messages"][0]["content"]
+                    self.assertNotIn("AI Foundations", prompt)
+
     def test_chat_returns_conversation_reply_without_retrieval_or_sources(self):
         with (
             patch.object(
